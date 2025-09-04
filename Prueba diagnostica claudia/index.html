@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jugadores de Futbol</title>
+</head>
+<body>
+ <p>Jugadores en los equipos de Futbol</p>
+  <p>Equipo 1: <input type="number" id="e1"></p>
+  <p>Equipo 2: <input type="number" id="e2"></p>
+  <button onclick="sumar()">Sumar</button>
+
+  <script>
+    function sumar(){
+      alert("Total jugadores: " + ((+e1.value)+(+e2.value)));
+    }
+  </script>
+</body>
+</html>
